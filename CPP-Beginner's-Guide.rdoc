@@ -8,7 +8,7 @@ This guide serves to explain basic syntax. It will not cover more meta-topics (s
 
 Variables are the most basic "thing" in programming. A variable can store values of its type. Some types are numerical (`int`, `float`, `double`, `long`) and some are not (`string`, `bool`, `char`).
 
-Int, short for integer, stores a whole number. Long can store larger numbers. Float can store decimal places, and double is a larger float. Char stores a single character, such as 'a' or 'b', and a string is a list of chars arranged to make a word (such as "abc" or "this is a string"). Bool, short for boolean is always true or false.
+`int`, short for integer, stores a whole number. `long` can store larger numbers. `float` can store decimal places, and `double`s are larger floats. `char` stores a single character, such as 'a' or 'b', and a `string` is a list of `char`s arranged to make a word (such as "abc" or "this is a string"). A `bool`, short for boolean, is always true or false.
 
 #### Declaration and Assignment
 

@@ -12,7 +12,7 @@ Variables are the most basic "thing" in programming. A variable can store values
 
 #### Declaration and Assignment
 
-Variables must be both _declared_ and _assigned_. Declaring a variable is simply saying it exists. This is done by first stating the type (seen above) and then naming it. Names must not start with a number, but can contain them anywhere else. Generally, when naming variables, they should be short but descriptive and conform to a style of your choice. **Remember that all statements must end with a ';'**
+Variables must be both _declared_ and _assigned_. Declaring a variable is simply saying it exists. This is done by first stating the type (seen above) and then naming it. Names must not start with a number, but can contain them anywhere else. Generally, when naming variables, they should be short but descriptive and conform to a style of your choice. **Remember that all statements must end with a `;`.**
 
 Here are a few examples:
 ```c++
